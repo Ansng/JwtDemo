@@ -19,6 +19,7 @@ public class AdminController {
     @PreAuthorize("hasRole('ADMIN')")
     @GetMapping("/viewAll-Data")
     public List<MyUser> viewAll(){
+        System.out.println("kjhgfdsa");
 
 //        Authentication authentication= SecurityContextHolder.getContext().getAuthentication();
 //        System.out.println(authentication.getAuthorities());
